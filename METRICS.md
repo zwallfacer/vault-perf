@@ -1,6 +1,6 @@
 # ML Yield Hunter — performance
 
-_Generated 2027-01-02 01:00 UTC by [vault-perf](../../). Time-weighted, net of fees and funding._
+_Generated 2027-01-02 10:50 UTC by [vault-perf](../../). Time-weighted, net of fees and funding._
 
 | metric | value |
 |---|---|
@@ -12,9 +12,9 @@ _Generated 2027-01-02 01:00 UTC by [vault-perf](../../). Time-weighted, net of f
 | Sortino (target=0) | +0.10 |
 | Calmar (APR/maxDD) | -1.25 |
 
-Window: **36.9 days**, 1757 samples, median gap 2.00h.
+Window: **36.9 days**, 1764 samples, median gap 2.00h.
 
-> ⚠️ 1351 period(s) carrying $+0.02 were excluded
+> ⚠️ 1358 period(s) carrying $+0.02 were excluded
 > (starting equity below $1.00). The figures above do not represent that P&L.
 
 Drawdown is measured on the time-weighted curve, not on account value — a
